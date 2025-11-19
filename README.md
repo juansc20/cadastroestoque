@@ -16,11 +16,10 @@ Exemplo de itens usados: Mouse, Teclado, Monitor, Impressora (pode ser qualquer 
 
 🗂 Estrutura do Projeto
 mini-erp-estoque/
-│
-├── estoque.py              # Código principal do sistema
-├── grafico_estoque.py      # Código para gerar o gráfico
-├── estoque.txt             # Arquivo onde os itens são salvos
-└── README.md               # Documentação do projeto
+- estoque.py              # Código principal do sistema
+- grafico_estoque.py      # Código para gerar o gráfico
+- stoque.txt             # Arquivo onde os itens são salvos
+- EADME.md               # Documentação do projeto
 
 ▶️ Como Executar
 1. Instale o matplotlib (caso ainda não tenha)
